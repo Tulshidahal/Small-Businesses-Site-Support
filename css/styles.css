@@ -855,6 +855,10 @@ a:focus {
     width: 46%;
   }
 
+  .hero .browser-card {
+    display: none;
+  }
+
   .preview-frame {
     height: 680px;
   }
