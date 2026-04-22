@@ -1,44 +1,50 @@
-# Small Business Site Support
+# Small Businesses Site Support
 
-A clean, responsive static website concept for a small-business website support service.
+A responsive static website for a small-business website support service.
 
-This project was built to show practical front-end execution: clear layout, simple content structure,
-responsive behavior, reusable sections, and a lightweight codebase that is easy to update.
+This project shows a practical, lightweight front-end build: clear pages, reusable layouts,
+responsive sections, simple calls to action, and a template preview library for future client
+work.
 
-## Project Overview
+## Live Site
 
-Small Business Site Support is a multi-page marketing website with a simple service-oriented flow:
+GitHub Pages deployment:
 
-- Home page with hero, service explanation, audience fit, benefits, service cards, sample work, and CTA
-- Packages page with reusable card layout and FAQ structure
-- Sample Work page featuring a single project card
-- Templates page with local template previews
-- Contact page with a structured inquiry form layout
+```text
+https://tulshidahal.github.io/Small-Businesses-Site-Support/
+```
 
-The public version intentionally uses placeholder contact details and no private pricing model.
+## Pages
+
+- `index.html` - Home page
+- `packages.html` - Service package examples
+- `sample-work.html` - Sample work page
+- `templates.html` - Template preview library
+- `contact.html` - Contact form page
+
+## Features
+
+- Mobile-first responsive layout
+- Clean multi-page navigation
+- Custom SVG logo
+- Pricing/service cards
+- FAQ section
+- Sample work section
+- Contact form connected to FormSubmit
+- Local template preview library
+- Lightweight static deployment with no build step
 
 ## Tech Stack
 
 - HTML5
 - CSS3
-- Responsive layout with CSS Grid and Flexbox
-- Static assets only
-- No framework required
-- No build step required
-
-## What I Focused On
-
-- Mobile-first layout
-- Clean navigation across multiple pages
-- Reusable card and section patterns
-- Accessible form labels and focus states
-- Controlled content width and readable spacing
-- Lightweight styling without unnecessary animation
-- Recruiter-friendly project structure
+- CSS Grid
+- Flexbox
+- Static assets
 
 ## Run Locally
 
-Open `index.html` directly in a browser, or run a local static server:
+Open `index.html` directly in a browser, or run:
 
 ```bash
 python3 -m http.server 8000
@@ -52,7 +58,7 @@ http://localhost:8000
 
 ## Notes
 
-This repository is a sanitized portfolio version. Real contact information, live form endpoints, and
-private business details are not included.
+This is a static website. Form submissions are handled through FormSubmit and require the receiving
+email address to be confirmed before live submissions are delivered.
 
-Some preview templates are adapted from Start Bootstrap templates under the MIT license.
+Template preview assets are adapted from Start Bootstrap templates under the MIT license.

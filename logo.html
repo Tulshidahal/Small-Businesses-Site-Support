@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Small Business Site Support – Logo</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #F4F6FB;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 48px 24px 80px;
+  }
+
+  h1.page-title {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #8A96B0;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+
+  /* ── LOGO CARD (white) ── */
+  .logo-card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 6px 40px rgba(14,42,140,.09), 0 1px 6px rgba(14,42,140,.06);
+    padding: 56px 64px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    width: 100%;
+    max-width: 700px;
+    margin-bottom: 28px;
+  }
+
+  /* ── ICON ── */
+  .icon-wrap {
+    flex-shrink: 0;
+    width: 100px;
+    height: 100px;
+    position: relative;
+  }
+
+  .browser-frame {
+    width: 100px;
+    height: 76px;
+    background: linear-gradient(145deg, #1E4FC7, #0A2B8C);
+    border-radius: 10px;
+    position: relative;
+    box-shadow: 0 8px 28px rgba(10,43,140,.32);
+    overflow: hidden;
+  }
+
+  /* top bar */
+  .browser-topbar {
+    height: 20px;
+    background: rgba(0,0,0,.22);
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    gap: 5px;
+  }
+  .dot { width: 6px; height: 6px; border-radius: 50%; }
+  .dot.r { background: #FF6060; }
+  .dot.y { background: #FFD060; }
+  .dot.g { background: #5EE080; }
+  .address-bar {
+    margin-left: 8px;
+    flex: 1;
+    height: 9px;
+    background: rgba(255,255,255,.14);
+    border-radius: 5px;
+  }
+
+  /* screen */
+  .browser-screen {
+    position: absolute;
+    inset: 20px 0 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* shield */
+  .shield-wrap {
+    position: relative;
+    width: 36px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .shield {
+    width: 36px;
+    height: 40px;
+  }
+
+  /* orange underline stripe */
+  .browser-stripe {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #F4842A, #FF9F50);
+    border-radius: 0 0 10px 10px;
+  }
+
+  /* small gear badge */
+  .gear-badge {
+    position: absolute;
+    bottom: -4px;
+    right: -4px;
+    width: 26px;
+    height: 26px;
+    background: linear-gradient(135deg, #F4842A, #FF9F50);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(244,132,42,.45);
+    border: 2px solid #fff;
+    font-size: 13px;
+  }
+
+  /* ── WORDMARK ── */
+  .wordmark {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .wm-eyebrow {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 600;
+    font-size: 10.5px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #6A7BA0;
+    margin-bottom: 3px;
+  }
+
+  .wm-main {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+    font-size: 38px;
+    line-height: 1;
+    color: #0A2B8C;
+    letter-spacing: -0.5px;
+  }
+
+  .wm-main span {
+    color: #1E4FC7;
+  }
+
+  .wm-underline {
+    height: 3.5px;
+    width: 220px;
+    background: linear-gradient(90deg, #F4842A, #FF9F50);
+    border-radius: 2px;
+    margin-top: 7px;
+    margin-bottom: 9px;
+  }
+
+  .wm-tagline {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 2.8px;
+    text-transform: uppercase;
+    color: #8A96B0;
+  }
+
+  /* ── DARK VARIANT ── */
+  .logo-card.dark {
+    background: linear-gradient(145deg, #0A2B8C, #071A60);
+  }
+  .logo-card.dark .wm-eyebrow { color: #7A8EC4; }
+  .logo-card.dark .wm-main { color: #E8EFFF; }
+  .logo-card.dark .wm-main span { color: #A8BFFF; }
+  .logo-card.dark .wm-tagline { color: #6070A0; }
+  .logo-card.dark .browser-frame {
+    background: linear-gradient(145deg, #2A5EDA, #1A3FA0);
+  }
+
+  /* ── MINIMAL VARIANT ── */
+  .logo-card.minimal {
+    background: #0F1A3A;
+    padding: 40px 48px;
+  }
+  .logo-card.minimal .wm-eyebrow { color: #4A5880; display: none; }
+  .logo-card.minimal .wm-main { color: #fff; font-size: 28px; }
+  .logo-card.minimal .wm-main span { color: #A8BFFF; }
+  .logo-card.minimal .wm-tagline { display: none; }
+  .logo-card.minimal .wm-underline { width: 160px; }
+  .logo-card.minimal .icon-wrap { width: 64px; height: 64px; }
+  .logo-card.minimal .browser-frame { width: 64px; height: 48px; border-radius: 7px; }
+  .logo-card.minimal .browser-topbar { height: 13px; }
+  .logo-card.minimal .dot { width: 4px; height: 4px; }
+  .logo-card.minimal .gear-badge { width: 18px; height: 18px; font-size: 9px; bottom: -2px; right: -2px; }
+  .logo-card.minimal .wm-main { font-size: 26px; }
+  .logo-card.minimal .wm-underline { margin-top: 5px; margin-bottom: 0; height: 2.5px; width: 140px; }
+
+  /* ── ICON ONLY ── */
+  .logo-card.icon-only {
+    justify-content: center;
+    max-width: 220px;
+    padding: 40px;
+  }
+  .logo-card.icon-only .icon-wrap { width: 120px; height: 120px; }
+  .logo-card.icon-only .browser-frame { width: 120px; height: 92px; border-radius: 12px; }
+  .logo-card.icon-only .browser-topbar { height: 24px; }
+  .logo-card.icon-only .dot { width: 8px; height: 8px; }
+  .logo-card.icon-only .gear-badge { width: 34px; height: 34px; font-size: 17px; }
+  .logo-card.icon-only .shield { width: 44px; height: 50px; }
+
+  /* ── COLOR PALETTE ── */
+  .palette-section {
+    margin-top: 12px;
+    width: 100%;
+    max-width: 700px;
+  }
+  .palette-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #8A96B0;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .palette {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .swatch {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .swatch-color {
+    width: 64px;
+    height: 64px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.10);
+  }
+  .swatch-name {
+    font-size: 10px;
+    font-weight: 600;
+    color: #6A7A9A;
+    letter-spacing: .5px;
+  }
+  .swatch-hex {
+    font-size: 9.5px;
+    color: #9AAAC0;
+    font-family: monospace;
+  }
+
+  .variants-row {
+    display: flex;
+    gap: 16px;
+    width: 100%;
+    max-width: 700px;
+    flex-wrap: wrap;
+    margin-bottom: 0;
+  }
+  .variants-row .logo-card {
+    flex: 1;
+    min-width: 260px;
+    margin-bottom: 0;
+  }
+</style>
+</head>
+<body>
+
+<h1 class="page-title">Brand Identity · Small Business Site Support</h1>
+
+<!-- PRIMARY LOGO: White BG -->
+<div class="logo-card">
+  <div class="icon-wrap">
+    <div class="browser-frame">
+      <div class="browser-topbar">
+        <div class="dot r"></div>
+        <div class="dot y"></div>
+        <div class="dot g"></div>
+        <div class="address-bar"></div>
+      </div>
+      <div class="browser-screen">
+        <div class="shield-wrap">
+          <svg class="shield" viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 2L4 8v12c0 9 6.5 17.4 14 20 7.5-2.6 14-11 14-20V8L18 2z" 
+                  fill="url(#sg1)"/>
+            <defs>
+              <linearGradient id="sg1" x1="4" y1="2" x2="32" y2="42" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F4842A"/>
+                <stop offset="100%" stop-color="#E06010"/>
+              </linearGradient>
+            </defs>
+            <polyline points="11,21 16,27 25,15" stroke="white" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+      <div class="browser-stripe"></div>
+    </div>
+    <div class="gear-badge">⚙</div>
+  </div>
+
+  <div class="wordmark">
+    <div class="wm-eyebrow">Small Business</div>
+    <div class="wm-main">Site <span>Support</span></div>
+    <div class="wm-underline"></div>
+    <div class="wm-tagline">Reliable · Professional · Trusted</div>
+  </div>
+</div>
+
+<!-- DARK VARIANT -->
+<div class="logo-card dark">
+  <div class="icon-wrap">
+    <div class="browser-frame">
+      <div class="browser-topbar">
+        <div class="dot r"></div>
+        <div class="dot y"></div>
+        <div class="dot g"></div>
+        <div class="address-bar"></div>
+      </div>
+      <div class="browser-screen">
+        <div class="shield-wrap">
+          <svg class="shield" viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 2L4 8v12c0 9 6.5 17.4 14 20 7.5-2.6 14-11 14-20V8L18 2z" fill="url(#sg2)"/>
+            <defs>
+              <linearGradient id="sg2" x1="4" y1="2" x2="32" y2="42" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FF9F50"/>
+                <stop offset="100%" stop-color="#F4842A"/>
+              </linearGradient>
+            </defs>
+            <polyline points="11,21 16,27 25,15" stroke="white" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+      <div class="browser-stripe"></div>
+    </div>
+    <div class="gear-badge">⚙</div>
+  </div>
+
+  <div class="wordmark">
+    <div class="wm-eyebrow">Small Business</div>
+    <div class="wm-main">Site <span>Support</span></div>
+    <div class="wm-underline"></div>
+    <div class="wm-tagline">Reliable · Professional · Trusted</div>
+  </div>
+</div>
+
+<!-- BOTTOM ROW: Minimal + Icon Only -->
+<div class="variants-row">
+  <!-- Minimal compact -->
+  <div class="logo-card minimal">
+    <div class="icon-wrap">
+      <div class="browser-frame">
+        <div class="browser-topbar" style="padding:0 7px;gap:3px;">
+          <div class="dot r"></div>
+          <div class="dot y"></div>
+          <div class="dot g"></div>
+          <div class="address-bar"></div>
+        </div>
+        <div class="browser-screen">
+          <svg viewBox="0 0 36 42" fill="none" style="width:22px;height:26px;">
+            <path d="M18 2L4 8v12c0 9 6.5 17.4 14 20 7.5-2.6 14-11 14-20V8L18 2z" fill="url(#sg3)"/>
+            <defs>
+              <linearGradient id="sg3" x1="4" y1="2" x2="32" y2="42" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FF9F50"/>
+                <stop offset="100%" stop-color="#F4842A"/>
+              </linearGradient>
+            </defs>
+            <polyline points="11,21 16,27 25,15" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="browser-stripe"></div>
+      </div>
+      <div class="gear-badge" style="width:18px;height:18px;font-size:9px;">⚙</div>
+    </div>
+    <div class="wordmark">
+      <div class="wm-eyebrow">Small Business</div>
+      <div class="wm-main" style="font-size:24px;">Site <span>Support</span></div>
+      <div class="wm-underline"></div>
+      <div class="wm-tagline"></div>
+    </div>
+  </div>
+
+  <!-- Icon mark only -->
+  <div class="logo-card icon-only">
+    <div class="icon-wrap" style="width:110px;height:110px;">
+      <div class="browser-frame" style="width:110px;height:84px;border-radius:11px;">
+        <div class="browser-topbar" style="height:22px;">
+          <div class="dot r" style="width:7px;height:7px;"></div>
+          <div class="dot y" style="width:7px;height:7px;"></div>
+          <div class="dot g" style="width:7px;height:7px;"></div>
+          <div class="address-bar"></div>
+        </div>
+        <div class="browser-screen">
+          <svg viewBox="0 0 36 42" fill="none" style="width:40px;height:46px;">
+            <path d="M18 2L4 8v12c0 9 6.5 17.4 14 20 7.5-2.6 14-11 14-20V8L18 2z" fill="url(#sg4)"/>
+            <defs>
+              <linearGradient id="sg4" x1="4" y1="2" x2="32" y2="42" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F4842A"/>
+                <stop offset="100%" stop-color="#E06010"/>
+              </linearGradient>
+            </defs>
+            <polyline points="11,21 16,27 25,15" stroke="white" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="browser-stripe"></div>
+      </div>
+      <div class="gear-badge" style="width:30px;height:30px;font-size:15px;bottom:-3px;right:-3px;">⚙</div>
+    </div>
+  </div>
+</div>
+
+<!-- COLOR PALETTE -->
+<div class="palette-section" style="margin-top:28px;">
+  <div class="palette-label">Brand Palette</div>
+  <div class="palette">
+    <div class="swatch">
+      <div class="swatch-color" style="background:#0A2B8C;"></div>
+      <div class="swatch-name">Navy Blue</div>
+      <div class="swatch-hex">#0A2B8C</div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#1E4FC7;"></div>
+      <div class="swatch-name">Royal Blue</div>
+      <div class="swatch-hex">#1E4FC7</div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#F4842A;"></div>
+      <div class="swatch-name">Ember Orange</div>
+      <div class="swatch-hex">#F4842A</div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#FF9F50;"></div>
+      <div class="swatch-name">Warm Amber</div>
+      <div class="swatch-hex">#FF9F50</div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#F4F6FB; border:1px solid #DDE3EF;"></div>
+      <div class="swatch-name">Cloud White</div>
+      <div class="swatch-hex">#F4F6FB</div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#6A7BA0;"></div>
+      <div class="swatch-name">Slate</div>
+      <div class="swatch-hex">#6A7BA0</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
